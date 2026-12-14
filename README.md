@@ -1,7 +1,7 @@
 # KarirKu – Website Informasi Lowongan Magang dan Pekerjaan
 
 ## Identitas
-- **Nama / NIM:** _(isi nama dan NIM)_
+- **Nama / NIM:** _(fadis rindu sayidina_241091700075)_
 - **Nomor absensi / Tema:** 7 – Website Informasi Lowongan Magang dan Pekerjaan
 - **Mata kuliah:** Pemrograman Web 1 (UAS Ganjil 2026/2027), Universitas Pamulang Kampus Serang
 
