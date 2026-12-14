@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KarirKu – Info Lowongan Magang & Pekerjaan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#beranda">Karir<span>Ku</span></a>
+    <button id="menuBtn" aria-label="Buka menu">Menu</button>
+    <nav id="nav" aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a><a href="#lowongan">Lowongan</a>
+      <a href="#daftar">Daftar</a><a href="#pelamar">Data Pelamar</a><a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="beranda" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Temukan magang dan kerja pertamamu.</h1>
+      <p>KarirKu mengumpulkan lowongan magang dan pekerjaan untuk mahasiswa dan fresh graduate: lengkap dengan perusahaan, persyaratan, lokasi, dan tenggat pendaftaran.</p>
+      <a class="btn" href="#lowongan">Lihat lowongan</a>
+      <a class="btn ghost" href="#daftar">Kirim lamaran</a>
+    </div>
+    <svg viewBox="0 0 220 180" role="img" aria-label="Ilustrasi tas kerja dan daftar lowongan">
+      <rect x="10" y="20" width="200" height="140" rx="14" fill="#0F766E"/>
+      <rect x="30" y="40" width="110" height="12" rx="6" fill="#fff"/>
+      <rect x="30" y="64" width="150" height="10" rx="5" fill="#9AD4CC"/>
+      <rect x="30" y="84" width="130" height="10" rx="5" fill="#9AD4CC"/>
+      <rect x="30" y="104" width="90" height="10" rx="5" fill="#9AD4CC"/>
+      <rect x="120" y="108" width="80" height="60" rx="10" fill="#F5A524"/>
+      <rect x="148" y="98" width="24" height="14" rx="5" fill="none" stroke="#14213D" stroke-width="5"/>
+      <rect x="120" y="132" width="80" height="6" fill="#14213D" opacity=".25"/>
+    </svg>
+  </div>
+</section>
+
+<section id="lowongan" class="wrap sec">
+  <h2>Daftar Lowongan</h2>
+  <div class="filter">
+    <label>Cari posisi, perusahaan, atau kota
+      <input type="search" id="cari" placeholder="mis. Web Developer, Serang">
+    </label>
+    <label>Jenis
+      <select id="filterTipe"><option value="semua">Semua</option><option>Magang</option><option>Pekerjaan</option></select>
+    </label>
+    <button type="button" class="btn small" id="muatUlang">Muat ulang data</button>
+  </div>
+  <p id="pesanAjax" role="status"></p>
+  <p id="jumlah" class="muted"></p>
+  <div id="daftarLowongan" class="grid"></div>
+</section>
+
+<section id="daftar" class="band">
+  <div class="wrap sec narrow">
+    <h2>Formulir Pendaftaran</h2>
+    <p class="muted">Kolom bertanda <b class="req">*</b> wajib diisi.</p>
+    <form id="formLamar" novalidate>
+      <label>Nama lengkap <b class="req">*</b><input type="text" id="nama" placeholder="Nama sesuai KTP"><span class="err" data-for="nama"></span></label>
+      <label>Email <b class="req">*</b><input type="email" id="email" placeholder="nama@email.com"><span class="err" data-for="email"></span></label>
+      <label>Nomor telepon <b class="req">*</b><input type="tel" id="telepon" placeholder="08123456789"><span class="err" data-for="telepon"></span></label>
+      <label>Lowongan yang dilamar <b class="req">*</b><select id="posisi"><option value="">-- Pilih lowongan --</option></select><span class="err" data-for="posisi"></span></label>
+      <label>Tanggal siap mulai <b class="req">*</b><input type="date" id="tanggal"><span class="err" data-for="tanggal"></span></label>
+      <label>Alasan melamar <b class="req">*</b><textarea id="motivasi" rows="4" placeholder="Minimal 20 karakter"></textarea><span class="err" data-for="motivasi"></span></label>
+      <button type="submit" class="btn">Kirim lamaran</button>
+    </form>
+  </div>
+</section>
+
+<section id="pelamar" class="wrap sec">
+  <h2>Data Pelamar</h2>
+  <p class="muted" id="totalPelamar"></p>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>No</th><th>Nama</th><th>Email</th><th>Telepon</th><th>Lowongan</th><th>Mulai</th><th>Aksi</th></tr></thead>
+      <tbody id="tbPelamar"></tbody>
+    </table>
+  </div>
+</section>
+</main>
+
+<div id="notif" role="alert"></div>
+
+<footer id="kontak">
+  <div class="wrap">
+    <p><b>KarirKu</b> – proyek UAS Pemrograman Web 1, Universitas Pamulang Kampus Serang.</p>
+    <p>Kontak: karir@karirku.example · 0812-0000-0000 · Serang, Banten</p>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
