@@ -38,7 +38,5 @@ AJAX tidak berjalan jika `index.html` dibuka langsung (file://). Gunakan salah s
 
 ## Tautan
 - Website: _(isi tautan GitHub Pages)_
-- Video tutorial: _(isi tautan video)_
+- Video tutorial: _(https://youtu.be/lFbSBbawZm0)_
 
-## Screenshot
-_(tambahkan screenshot tampilan desktop dan mobile di folder `img/` lalu tautkan di sini)_
