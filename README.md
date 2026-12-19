@@ -37,6 +37,6 @@ AJAX tidak berjalan jika `index.html` dibuka langsung (file://). Gunakan salah s
 3. Publikasikan lewat **GitHub Pages**.
 
 ## Tautan
-- Website: _(isi tautan GitHub Pages)_
-- Video tutorial: _(https://youtu.be/lFbSBbawZm0)_
+- Website: _ https://fadissyadhna.github.io/Uas_fadisrindusayidina_241091700075_Informasi-Lowongan-Magang/
+- Video tutorial: _ https://youtu.be/lFbSBbawZm0
 
